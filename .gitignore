@@ -1,0 +1,20 @@
+# Carpetas de compilación
+bin/
+obj/
+
+# Configuraciones de Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos de paquetes
+packages/
+node_modules/
+
+# Base de datos y secretos
+*.db
+*.db-journal
+appsettings.Development.json
